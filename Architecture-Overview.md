@@ -1,5 +1,3 @@
-# Architecture Overview
-
 [← Home](Home) | [System Components →](System-Components)
 
 ---
