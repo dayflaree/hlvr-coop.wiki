@@ -1,4 +1,4 @@
-[← Player Management](Player-Management) | [Plugin & Gamemode System →](Plugin-Gamemode-System)
+[← Player Management](Player-Management) | [Lua API Reference →](Lua-API-Reference)
 
 ---
 
